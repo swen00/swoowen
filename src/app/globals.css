@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: theme("colors.canvas");
+  color: theme("colors.ink.DEFAULT");
+  font-feature-settings: "ss01", "cv02";
+}
+
+*::selection {
+  background-color: theme("colors.accent.soft");
+}
+
+textarea,
+input {
+  font-variant-numeric: tabular-nums;
+}
