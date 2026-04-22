@@ -43,6 +43,7 @@ function AppNav() {
         <nav className="flex items-center gap-1 text-sm">
           <NavLink href="/projects">Projects</NavLink>
           <NavLink href="/characters">Characters</NavLink>
+          <NavLink href="/batch">Batch</NavLink>
         </nav>
       </div>
     </header>
